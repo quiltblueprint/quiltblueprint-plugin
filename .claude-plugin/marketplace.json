@@ -1,0 +1,18 @@
+{
+  "name": "quilt-blueprint",
+  "owner": {
+    "name": "Quilt Blueprint",
+    "email": "help@quiltblueprint.com"
+  },
+  "metadata": {
+    "description": "Quilt Blueprint for Claude: quilt fabric and block cutting charts from Quilt Blueprint's calculators."
+  },
+  "plugins": [
+    {
+      "name": "quilt-blueprint",
+      "source": "./",
+      "description": "How much fabric your quilt needs, and a block's cutting list checked, from Quilt Blueprint's calculators.",
+      "version": "1.0.0"
+    }
+  ]
+}

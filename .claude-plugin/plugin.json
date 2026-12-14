@@ -1,0 +1,21 @@
+{
+  "name": "quilt-blueprint",
+  "displayName": "Quilt Blueprint",
+  "version": "1.0.0",
+  "description": "Ask how much fabric your quilt needs, from the blocks to the border, binding and backing, or check a block's cutting list: the answers come from Quilt Blueprint's quilting calculators, with a link to the page that shows the same numbers.",
+  "author": {
+    "name": "Quilt Blueprint",
+    "email": "help@quiltblueprint.com",
+    "url": "https://quiltblueprint.com"
+  },
+  "homepage": "https://quiltblueprint.com/connector",
+  "privacyPolicyUrl": "https://quiltblueprint.com/privacy",
+  "repository": "https://github.com/quiltblueprint/quiltblueprint-plugin",
+  "license": "MIT",
+  "keywords": [
+    "quilting",
+    "quilt fabric",
+    "cutting list",
+    "sewing"
+  ]
+}

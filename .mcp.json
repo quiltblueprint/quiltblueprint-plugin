@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "quilt-blueprint": {
+      "type": "http",
+      "url": "https://quiltblueprint.com/api/mcp"
+    }
+  }
+}
